@@ -1,0 +1,27 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background-color: lavender;
+}
+
+.container{
+    width: 85%;
+    margin: auto;
+    padding: 10px 10px;
+    background-color: blanchedalmond;
+}
+
+.container header{
+    display: inline-block;
+    width:100% ;
+}
+
+
+.container header h1{
+    text-align: center;
+}
